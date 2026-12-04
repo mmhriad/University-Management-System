@@ -33,10 +33,10 @@ A console-based University Management System written in 8086 Assembly Language f
 ## How to Run
 
 1. Download and install **emu8086** (8086 Microprocessor Emulator).
-2. Open `U_M_S.asm` in emu8086.
+2. Open `UMS.asm` in emu8086.
 3. Click **Emulate** (or **Compile** and **Run**).
 4. Use the default credentials above to log in and explore the menus.
 
 ## File Structure
 
-- `U_M_S.asm` — Complete 8086 assembly source code (`.MODEL SMALL`, `.STACK 100h`).
+- `UMS.asm` — Complete 8086 assembly source code (`.MODEL SMALL`, `.STACK 100h`).
