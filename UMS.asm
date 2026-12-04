@@ -98,7 +98,7 @@ MAX_RECORDS       EQU 40
     PresentTemp    DW 0
     TotalTemp      DW 0
     GradePointTemp DW 0
-    GradeLabels    DB 'A+','A ','B ','C ','D ','F '
+    GradeLabels    DB 'A+','A ','B ','C ','D ','F ' 
 
     DEL_TABLE_BASE DW 0
     DEL_REC_SIZE   DW 0
